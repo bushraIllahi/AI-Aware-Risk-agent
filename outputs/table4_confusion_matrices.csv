@@ -1,0 +1,11 @@
+Model,Actual,Pred Anomaly,Pred Normal
+DT,Anomaly,18208,18
+DT,Normal,30,1744
+RF,Anomaly,18224,2
+RF,Normal,42,1732
+K-NN,Anomaly,18188,38
+K-NN,Normal,65,1709
+Ada Boost,Anomaly,18209,17
+Ada Boost,Normal,141,1633
+SVM,Anomaly,17885,341
+SVM,Normal,433,1341

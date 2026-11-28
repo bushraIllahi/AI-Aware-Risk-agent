@@ -1,0 +1,11 @@
+Model,Class,Precision,Recall,F1
+DT,Anomaly,0.998,0.999,0.999
+DT,Normal,0.99,0.983,0.986
+RF,Anomaly,0.998,1.0,0.999
+RF,Normal,0.999,0.976,0.987
+K-NN,Anomaly,0.996,0.998,0.997
+K-NN,Normal,0.978,0.963,0.971
+Ada Boost,Anomaly,0.992,0.999,0.996
+Ada Boost,Normal,0.99,0.921,0.954
+SVM,Anomaly,0.976,0.981,0.979
+SVM,Normal,0.797,0.756,0.776
