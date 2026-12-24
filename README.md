@@ -1,6 +1,6 @@
-# IoT Intrusion Detection with Machine Learning (IoTID20)
+# AI based Intrusion Detection with Machine Learning (IoTID20)
 
-Implementation of the paper **"Machine Learning Algorithms for Intrusion Detection in IoT – Prediction and Performance Analysis"**
+Implementation of the paper **"Machine Learning Algorithms for Intrusion Detection – Prediction and Performance Analysis"**
 (Elmahfoud et al., Procedia Computer Science 236, 2024, pp. 460–467).
 
 **Language:** Python 3.9+ (use a TensorFlow-supported Python version to run LSTM)
