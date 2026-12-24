@@ -6,6 +6,7 @@
       "type": "debugpy",
       "request": "launch",
       "program": "${workspaceFolder}/main.py",
+      "python": "${workspaceFolder}/.venv312/Scripts/python.exe",
       "console": "integratedTerminal"
     },
     {
@@ -14,6 +15,24 @@
       "request": "launch",
       "program": "${workspaceFolder}/main.py",
       "args": ["--sample", "100000"],
+      "python": "${workspaceFolder}/.venv312/Scripts/python.exe",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run chronological LSTM (full dataset)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main_lstm.py",
+      "python": "${workspaceFolder}/.venv312/Scripts/python.exe",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run chronological LSTM (quick test, 100k flows)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main_lstm.py",
+      "args": ["--sample", "100000"],
+      "python": "${workspaceFolder}/.venv312/Scripts/python.exe",
       "console": "integratedTerminal"
     }
   ]

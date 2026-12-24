@@ -8,9 +8,9 @@ What this script does (same pipeline as Fig. 1 of the paper):
     3. Feature selection (low-variance filter)
     4. Split data 80% train / 20% test
     5. Normalise with Min-Max (0..1)
-    6. Train 5 classifiers: Decision Tree, Random Forest, k-NN, AdaBoost, SVM
+    6. Train 6 classifiers: Decision Tree, Random Forest, k-NN, AdaBoost, SVM, LSTM
     7. Evaluate: accuracy, precision, recall, F1, confusion matrix, ROC curve, Cohen's kappa, MAE
-    8. Save tables + charts into the  outputs/  folder
+    8. Save tables, charts, and risk-aware recommendations into outputs/
 
 Run:
     python main.py                      (full dataset)
@@ -39,6 +39,8 @@ from sklearn.preprocessing import LabelEncoder, MinMaxScaler
 from sklearn.svm import SVC
 from sklearn.tree import DecisionTreeClassifier
 
+from risk_aware_agent import RiskAwareAgent
+
 warnings.filterwarnings("ignore")
 
 # ----------------------------------------------------------------------------
@@ -51,6 +53,9 @@ TEST_SIZE = 0.20           # 80% train / 20% test  (paper, Section 3.2.5)
 VARIANCE_THRESHOLD = 0.5   # low-variance filter threshold (paper, Section 3.2.3: "0.0 to 0.5")
 SVM_MAX_TRAIN = 20000      # SVM is very slow on 250k rows, so it is trained on a sample.
                            # Set to None to train on everything (can take hours!)
+LSTM_MAX_TRAIN = 20000
+LSTM_EPOCHS = 10
+LSTM_BATCH_SIZE = 256
 
 
 # ----------------------------------------------------------------------------
@@ -115,15 +120,54 @@ def split_and_scale(X, y):
 
 
 # ----------------------------------------------------------------------------
-# STEP 6: THE FIVE CLASSIFIERS  (paper, Section 3 / Fig. 1)
+# STEP 6: THE SIX CLASSIFIERS  (paper, Section 3 / Fig. 1)
 # ----------------------------------------------------------------------------
-def get_models():
+class LSTMClassifier:
+    """Keras adapter that exposes the predict interface used by the other models."""
+
+    def __init__(self, n_features):
+        self.n_features = n_features
+        self.model = None
+
+    def fit(self, X, y):
+        import tensorflow as tf
+
+        tf.keras.utils.set_random_seed(RANDOM_STATE)
+        self.model = tf.keras.Sequential([
+            tf.keras.layers.Input(shape=(1, self.n_features)),
+            tf.keras.layers.LSTM(32),
+            tf.keras.layers.Dense(1, activation="sigmoid"),
+        ])
+        self.model.compile(optimizer="adam", loss="binary_crossentropy")
+        self.model.fit(
+            X.reshape((-1, 1, self.n_features)),
+            y,
+            epochs=LSTM_EPOCHS,
+            batch_size=LSTM_BATCH_SIZE,
+            verbose=0,
+        )
+        return self
+
+    def predict_proba(self, X):
+        if self.model is None:
+            raise RuntimeError("The LSTM classifier must be fitted before prediction.")
+        probabilities = self.model.predict(
+            X.reshape((-1, 1, self.n_features)), verbose=0
+        ).reshape(-1)
+        return np.column_stack((1 - probabilities, probabilities))
+
+    def predict(self, X):
+        return (self.predict_proba(X)[:, 1] >= 0.5).astype(int)
+
+
+def get_models(n_features):
     return {
         "DT":       DecisionTreeClassifier(random_state=RANDOM_STATE),
         "RF":       RandomForestClassifier(n_estimators=100, random_state=RANDOM_STATE, n_jobs=-1),
         "K-NN":     KNeighborsClassifier(n_neighbors=5, n_jobs=-1),
         "Ada Boost": AdaBoostClassifier(n_estimators=50, random_state=RANDOM_STATE),
         "SVM":      SVC(kernel="rbf", random_state=RANDOM_STATE),
+        "LSTM":     LSTMClassifier(n_features),
     }
 
 
@@ -139,16 +183,18 @@ def get_scores(model, X_test):
 # ----------------------------------------------------------------------------
 def train_and_evaluate(X_train, X_test, y_train, y_test):
     summary, per_class, confusions, rocs = [], [], {}, {}
+    predictions, confidences = {}, {}
 
-    for name, model in get_models().items():
+    for name, model in get_models(X_train.shape[1]).items():
         print(f"\n[4] Training {name} ...")
 
-        # SVM: train on a subset to keep the run time reasonable
+        # SVM and LSTM are trained on subsets to keep the run time reasonable
         Xt, yt = X_train, y_train
-        if name == "SVM" and SVM_MAX_TRAIN and len(X_train) > SVM_MAX_TRAIN:
-            idx = np.random.RandomState(RANDOM_STATE).choice(len(X_train), SVM_MAX_TRAIN, replace=False)
+        max_train = {"SVM": SVM_MAX_TRAIN, "LSTM": LSTM_MAX_TRAIN}.get(name)
+        if max_train and len(X_train) > max_train:
+            idx = np.random.RandomState(RANDOM_STATE).choice(len(X_train), max_train, replace=False)
             Xt, yt = X_train[idx], y_train[idx]
-            print(f"    (SVM trained on a {SVM_MAX_TRAIN}-row sample for speed)")
+            print(f"    ({name} trained on a {max_train}-row sample for speed)")
 
         t0 = time.time()
         model.fit(Xt, yt)
@@ -158,13 +204,20 @@ def train_and_evaluate(X_train, X_test, y_train, y_test):
         y_pred = model.predict(X_test)
         pred_time = time.time() - t0
 
+        scores = get_scores(model, X_test)
+        predictions[name] = y_pred.astype(int)
+        if hasattr(model, "predict_proba"):
+            confidences[name] = np.maximum(scores, 1 - scores)
+        else:
+            confidences[name] = None
+
         # ---- Metrics ----
         acc = accuracy_score(y_test, y_pred)
         correct = int((y_pred == y_test).sum())
         wrong = int((y_pred != y_test).sum())
         kappa = cohen_kappa_score(y_test, y_pred)
         mae = mean_absolute_error(y_test, y_pred)
-        fpr, tpr, _ = roc_curve(y_test, get_scores(model, X_test))
+        fpr, tpr, _ = roc_curve(y_test, scores)
         roc_auc = auc(fpr, tpr)
         rocs[name] = (fpr, tpr, roc_auc)
 
@@ -185,33 +238,75 @@ def train_and_evaluate(X_train, X_test, y_train, y_test):
         print(f"    Accuracy = {acc*100:.2f}%   wrong = {wrong}   AUC = {roc_auc:.4f}   "
               f"train {train_time:.1f}s")
 
-    return pd.DataFrame(summary), pd.DataFrame(per_class), confusions, rocs
+    risk_agent = RiskAwareAgent()
+    risk_rows = []
+    for sample_index in range(len(y_test)):
+        model_disagreement = len({
+            int(model_predictions[sample_index])
+            for model_predictions in predictions.values()
+        }) > 1
+        for name, model_predictions in predictions.items():
+            predicted_label = (
+                "Anomaly" if model_predictions[sample_index] == 1 else "Normal"
+            )
+            model_confidences = confidences[name]
+            confidence = (
+                None if model_confidences is None
+                else float(model_confidences[sample_index])
+            )
+            decision = risk_agent.assess(
+                predicted_label,
+                confidence,
+                model_disagreement=model_disagreement,
+            )
+            risk_rows.append({
+                "Model": name,
+                "Test_sample": sample_index,
+                "Predicted_label": predicted_label,
+                "Confidence": decision.confidence,
+                "Models_disagree": model_disagreement,
+                "Risk_level": decision.risk_level,
+                "Recommendation": decision.recommendation,
+                "Rationale": decision.rationale,
+                "Requires_human_review": decision.requires_human_review,
+            })
+
+    return (
+        pd.DataFrame(summary),
+        pd.DataFrame(per_class),
+        confusions,
+        rocs,
+        pd.DataFrame(risk_rows),
+    )
 
 
 # ----------------------------------------------------------------------------
 # STEP 8: SAVE TABLES AND CHARTS
 # ----------------------------------------------------------------------------
-def save_outputs(summary, per_class, confusions, rocs):
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
+def save_outputs(summary, per_class, confusions, rocs, risk_assessments, output_dir):
+    os.makedirs(output_dir, exist_ok=True)
 
-    summary.to_csv(os.path.join(OUTPUT_DIR, "table2_accuracy.csv"), index=False)
-    per_class.to_csv(os.path.join(OUTPUT_DIR, "table3_precision_recall_f1.csv"), index=False)
+    summary.to_csv(os.path.join(output_dir, "table2_accuracy.csv"), index=False)
+    per_class.to_csv(os.path.join(output_dir, "table3_precision_recall_f1.csv"), index=False)
+    risk_assessments.to_csv(
+        os.path.join(output_dir, "risk_assessments.csv"), index=False
+    )
 
     # Confusion matrices as a table (like Table 4 in the paper)
     rows = []
     for name, cm in confusions.items():
         rows.append({"Model": name, "Actual": "Anomaly", "Pred Anomaly": cm[0, 0], "Pred Normal": cm[0, 1]})
         rows.append({"Model": name, "Actual": "Normal", "Pred Anomaly": cm[1, 0], "Pred Normal": cm[1, 1]})
-    pd.DataFrame(rows).to_csv(os.path.join(OUTPUT_DIR, "table4_confusion_matrices.csv"), index=False)
+    pd.DataFrame(rows).to_csv(os.path.join(output_dir, "table4_confusion_matrices.csv"), index=False)
 
     # Chart 1: accuracy comparison
     plt.figure(figsize=(7, 4))
     bars = plt.bar(summary["Model"], summary["Accuracy (%)"], color="steelblue")
     plt.ylim(min(summary["Accuracy (%)"]) - 2, 100.5)
-    plt.ylabel("Accuracy (%)"); plt.title("Accuracy of the five classifiers")
+    plt.ylabel("Accuracy (%)"); plt.title("Accuracy of the classifiers")
     for b, v in zip(bars, summary["Accuracy (%)"]):
         plt.text(b.get_x() + b.get_width() / 2, v + 0.05, f"{v:.2f}", ha="center", fontsize=9)
-    plt.tight_layout(); plt.savefig(os.path.join(OUTPUT_DIR, "accuracy_comparison.png"), dpi=150); plt.close()
+    plt.tight_layout(); plt.savefig(os.path.join(output_dir, "accuracy_comparison.png"), dpi=150); plt.close()
 
     # Chart 2: confusion matrices
     fig, axes = plt.subplots(1, len(confusions), figsize=(4 * len(confusions), 3.6))
@@ -224,7 +319,7 @@ def save_outputs(summary, per_class, confusions, rocs):
             for j in range(2):
                 ax.text(j, i, f"{cm[i, j]}", ha="center", va="center",
                         color="white" if cm[i, j] > cm.max() / 2 else "black")
-    plt.tight_layout(); plt.savefig(os.path.join(OUTPUT_DIR, "confusion_matrices.png"), dpi=150); plt.close()
+    plt.tight_layout(); plt.savefig(os.path.join(output_dir, "confusion_matrices.png"), dpi=150); plt.close()
 
     # Chart 3: ROC curves (like Fig. 3 - 7)
     plt.figure(figsize=(6, 5))
@@ -233,7 +328,7 @@ def save_outputs(summary, per_class, confusions, rocs):
     plt.plot([0, 1], [0, 1], "k--", label="Random")
     plt.xlabel("False Positive Rate"); plt.ylabel("True Positive Rate")
     plt.title("ROC curves"); plt.legend(loc="lower right")
-    plt.tight_layout(); plt.savefig(os.path.join(OUTPUT_DIR, "roc_curves.png"), dpi=150); plt.close()
+    plt.tight_layout(); plt.savefig(os.path.join(output_dir, "roc_curves.png"), dpi=150); plt.close()
 
 
 # ----------------------------------------------------------------------------
@@ -243,6 +338,10 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--data", default=DATA_PATH, help="path to IoTID20 csv")
     parser.add_argument("--sample", type=int, default=None, help="use only N random rows (quick test)")
+    parser.add_argument(
+        "--output-dir", default=OUTPUT_DIR,
+        help="directory for metrics, charts, and risk assessments",
+    )
     args = parser.parse_args()
 
     if not os.path.exists(args.data):
@@ -252,14 +351,22 @@ def main():
     X, y = load_and_clean(args.data, args.sample)
     X = select_features(X)
     X_train, X_test, y_train, y_test = split_and_scale(X, y)
-    summary, per_class, confusions, rocs = train_and_evaluate(X_train, X_test, y_train, y_test)
-    save_outputs(summary, per_class, confusions, rocs)
+    summary, per_class, confusions, rocs, risk_assessments = train_and_evaluate(
+        X_train, X_test, y_train, y_test
+    )
+    save_outputs(
+        summary, per_class, confusions, rocs, risk_assessments, args.output_dir
+    )
 
     print("\n================ RESULTS (compare with Table 2 of the paper) ================")
     print(summary.to_string(index=False))
     print("\n================ Per-class metrics (Table 3) ================")
     print(per_class.to_string(index=False))
-    print(f"\nAll tables and charts saved in the '{OUTPUT_DIR}' folder.")
+    print(f"\nAll tables and charts saved in the '{args.output_dir}' folder.")
+    print(
+        "Risk-aware recommendations saved to "
+        f"'{os.path.join(args.output_dir, 'risk_assessments.csv')}'."
+    )
 
 
 if __name__ == "__main__":

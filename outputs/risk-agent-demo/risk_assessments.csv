@@ -1,0 +1,1201 @@
+Model,Test_sample,Predicted_label,Confidence,Models_disagree,Risk_level,Recommendation,Rationale,Requires_human_review
+DT,0,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,0,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,0,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,0,Anomaly,0.689340695486143,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,0,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,0,Anomaly,0.5945031642913818,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,1,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,1,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,1,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,1,Anomaly,0.7145421489967761,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,1,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,1,Anomaly,0.621497392654419,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,2,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,2,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,2,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,2,Anomaly,0.6540759611224418,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,2,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,2,Anomaly,0.5709099769592285,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,3,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,3,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,3,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,3,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,3,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,3,Anomaly,0.6229198575019836,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,4,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,4,Normal,0.8200000000000001,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,4,Anomaly,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,4,Normal,0.5894999087032067,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,4,Anomaly,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,4,Anomaly,0.7182029485702515,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,5,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,5,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,5,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,5,Anomaly,0.7259668019767198,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,5,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,5,Anomaly,0.6757464408874512,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,6,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,6,Anomaly,0.82,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,6,Anomaly,0.8,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,6,Anomaly,0.5990975762568881,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,6,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,6,Anomaly,0.7429656982421875,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,7,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,7,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,7,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,7,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,7,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,7,Anomaly,0.6179918646812439,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,8,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,8,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,8,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,8,Anomaly,0.6167575108417164,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,8,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,8,Anomaly,0.605863630771637,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,9,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,9,Anomaly,0.93,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,9,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,9,Anomaly,0.6592520470858861,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,9,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,9,Anomaly,0.6002471446990967,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,10,Anomaly,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,10,Anomaly,0.66,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,10,Anomaly,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,10,Normal,0.5475726021708318,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,10,Anomaly,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,10,Anomaly,0.6872204542160034,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,11,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,11,Normal,0.8200000000000001,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,11,Anomaly,0.8,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,11,Normal,0.5856928946249924,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,11,Anomaly,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,11,Anomaly,0.7351938486099243,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,12,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,12,Anomaly,0.96,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,12,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,12,Anomaly,0.5577306614781762,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,12,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,12,Anomaly,0.5838251113891602,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,13,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,13,Normal,0.88,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,13,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,13,Normal,0.6424696517335163,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,13,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,13,Anomaly,0.7999101877212524,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,14,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,14,Anomaly,0.81,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,14,Anomaly,0.6,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,14,Anomaly,0.6430377908720418,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,14,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,14,Anomaly,0.7303080558776855,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,15,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,15,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,15,Anomaly,0.8,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,15,Anomaly,0.5650714826171617,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,15,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,15,Anomaly,0.5744712352752686,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,16,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,16,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,16,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,16,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,16,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,16,Anomaly,0.6064086556434631,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,17,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,17,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,17,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,17,Anomaly,0.7247607606981136,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,17,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,17,Anomaly,0.6635885238647461,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,18,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,18,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,18,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,18,Anomaly,0.7075800520103427,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,18,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,18,Anomaly,0.5918419361114502,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,19,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,19,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,19,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,19,Anomaly,0.5843021756547495,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,19,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,19,Anomaly,0.7169104814529419,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,20,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,20,Anomaly,0.97,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,20,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,20,Anomaly,0.6628307402986846,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,20,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,20,Anomaly,0.7840036749839783,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,21,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,21,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,21,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,21,Anomaly,0.6148609414534969,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,21,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,21,Anomaly,0.7362679839134216,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,22,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,22,Anomaly,0.54,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,22,Normal,0.8,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,22,Normal,0.5126318797707761,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,22,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,22,Anomaly,0.7916948199272156,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,23,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,23,Anomaly,0.98,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,23,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,23,Anomaly,0.6225345784476323,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,23,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,23,Anomaly,0.7507615089416504,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,24,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,24,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,24,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,24,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,24,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,24,Anomaly,0.6215102672576904,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,25,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,25,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,25,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,25,Anomaly,0.68260735611972,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,25,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,25,Anomaly,0.5871016979217529,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,26,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,26,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,26,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,26,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,26,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,26,Anomaly,0.6020528674125671,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,27,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,27,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,27,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,27,Anomaly,0.7378541382622691,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,27,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,27,Anomaly,0.6368335485458374,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,28,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,28,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,28,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,28,Anomaly,0.7010448913551365,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,28,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,28,Anomaly,0.5962342023849487,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,29,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,29,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,29,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,29,Anomaly,0.7259668019767198,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,29,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,29,Anomaly,0.6586645841598511,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,30,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,30,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,30,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,30,Anomaly,0.6567302218334596,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,30,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,30,Anomaly,0.5852846503257751,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,31,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,31,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,31,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,31,Anomaly,0.5921030538699674,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,31,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,31,Anomaly,0.5827698707580566,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,32,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,32,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,32,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,32,Anomaly,0.7010448913551365,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,32,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,32,Anomaly,0.5958130955696106,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,33,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,33,Anomaly,0.98,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,33,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,33,Anomaly,0.5577306614781762,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,33,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,33,Anomaly,0.782031774520874,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,34,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,34,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,34,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,34,Anomaly,0.6252846232926597,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,34,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,34,Anomaly,0.783495306968689,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,35,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,35,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,35,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,35,Anomaly,0.7276798522127953,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,35,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,35,Anomaly,0.6166659593582153,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,36,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,36,Anomaly,0.75,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,36,Anomaly,0.8,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,36,Anomaly,0.5287951967547174,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,36,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,36,Anomaly,0.7309324741363525,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,37,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,37,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,37,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,37,Anomaly,0.711989295572076,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,37,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,37,Anomaly,0.6658536195755005,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,38,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,38,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,38,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,38,Anomaly,0.7075800520103427,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,38,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,38,Anomaly,0.5956088304519653,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,39,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,39,Anomaly,0.87,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,39,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,39,Anomaly,0.5756299304775688,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,39,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,39,Anomaly,0.5985469222068787,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,40,Anomaly,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,40,Anomaly,0.88,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,40,Normal,0.6,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,40,Anomaly,0.5468908457428842,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,40,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,40,Anomaly,0.8100950121879578,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,41,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,41,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,41,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,41,Anomaly,0.7158836742656471,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,41,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,41,Anomaly,0.5960801839828491,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,42,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,42,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,42,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,42,Anomaly,0.658076162282258,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,42,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,42,Anomaly,0.5934969186782837,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,43,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,43,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,43,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,43,Normal,0.6066349892292914,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,43,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,43,Anomaly,0.6093262434005737,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,44,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,44,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,44,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,44,Anomaly,0.7132291559459855,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,44,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,44,Anomaly,0.6572821140289307,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,45,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,45,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,45,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,45,Anomaly,0.6057240713693675,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,45,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,45,Anomaly,0.5848294496536255,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,46,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,46,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,46,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,46,Anomaly,0.6519426455242839,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,46,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,46,Anomaly,0.7638711333274841,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,47,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,47,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,47,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,47,Anomaly,0.7254600827767551,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,47,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,47,Anomaly,0.6110146045684814,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,48,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,48,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,48,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,48,Anomaly,0.7283159833221878,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,48,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,48,Anomaly,0.5936287045478821,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,49,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,49,Anomaly,0.97,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,49,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,49,Anomaly,0.6554636258490086,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,49,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,49,Anomaly,0.56517094373703,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,50,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,50,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,50,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,50,Anomaly,0.6611064696820348,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,50,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,50,Anomaly,0.7724601030349731,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,51,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,51,Anomaly,0.97,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,51,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,51,Anomaly,0.6891622813548368,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,51,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,51,Anomaly,0.7374681234359741,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,52,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,52,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,52,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,52,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,52,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,52,Anomaly,0.6161547899246216,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,53,Anomaly,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,53,Anomaly,0.88,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,53,Normal,0.8,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,53,Anomaly,0.5348814494268914,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,53,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,53,Anomaly,0.7902551889419556,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,54,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,54,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,54,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,54,Anomaly,0.7158836742656471,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,54,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,54,Anomaly,0.6204367876052856,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,55,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,55,Anomaly,0.87,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,55,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,55,Anomaly,0.6065511570374431,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,55,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,55,Anomaly,0.7198781967163086,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,56,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,56,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,56,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,56,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,56,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,56,Anomaly,0.6179121732711792,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,57,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,57,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,57,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,57,Anomaly,0.7378541382622691,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,57,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,57,Anomaly,0.6158525943756104,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,58,Anomaly,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,58,Anomaly,0.67,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,58,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,58,Anomaly,0.580850332736257,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,58,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,58,Anomaly,0.7341589331626892,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,59,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,59,Anomaly,0.95,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,59,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,59,Anomaly,0.6540759611224418,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,59,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,59,Anomaly,0.6137425303459167,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,60,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,60,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,60,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,60,Anomaly,0.6818670570132894,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,60,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,60,Anomaly,0.5891070365905762,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,61,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,61,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,61,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,61,Anomaly,0.686027286527012,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,61,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,61,Anomaly,0.5980269312858582,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,62,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,62,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,62,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,62,Anomaly,0.6721374433491502,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,62,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,62,Anomaly,0.6176002621650696,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,63,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,63,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,63,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,63,Anomaly,0.7107252106657681,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,63,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,63,Anomaly,0.5940684080123901,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,64,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,64,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,64,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,64,Anomaly,0.7026971120219895,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,64,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,64,Anomaly,0.6090101003646851,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,65,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,65,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,65,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,65,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,65,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,65,Anomaly,0.6318714022636414,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,66,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,66,Anomaly,0.92,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,66,Anomaly,0.6,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,66,Anomaly,0.5740004160313255,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,66,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,66,Anomaly,0.7504407167434692,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,67,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,67,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,67,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,67,Anomaly,0.7014918184807514,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,67,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,67,Anomaly,0.5981723070144653,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,68,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,68,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,68,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,68,Anomaly,0.6361984234463756,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,68,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,68,Anomaly,0.6124618649482727,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,69,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,69,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,69,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,69,Anomaly,0.7158836742656471,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,69,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,69,Anomaly,0.6047343015670776,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,70,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,70,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,70,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,70,Anomaly,0.6642642868342631,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,70,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,70,Anomaly,0.6152167320251465,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,71,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,71,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,71,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,71,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,71,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,71,Anomaly,0.6220321655273438,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,72,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,72,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,72,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,72,Anomaly,0.7254600827767551,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,72,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,72,Anomaly,0.5938422679901123,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,73,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,73,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,73,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,73,Anomaly,0.73533865158708,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,73,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,73,Anomaly,0.6117929220199585,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,74,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,74,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,74,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,74,Anomaly,0.7259668019767198,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,74,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,74,Anomaly,0.6668655872344971,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,75,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,75,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,75,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,75,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,75,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,75,Anomaly,0.614699125289917,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,76,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,76,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,76,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,76,Anomaly,0.7259668019767198,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,76,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,76,Anomaly,0.6277921199798584,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,77,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,77,Anomaly,0.98,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,77,Anomaly,0.8,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,77,Anomaly,0.6759046828965013,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,77,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,77,Anomaly,0.6428426504135132,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,78,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,78,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,78,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,78,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,78,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,78,Anomaly,0.6184096336364746,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,79,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,79,Anomaly,0.69,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,79,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,79,Anomaly,0.5644656406575465,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,79,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,79,Anomaly,0.657051682472229,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,80,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,80,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,80,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,80,Anomaly,0.7014918184807514,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,80,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,80,Anomaly,0.6105502843856812,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,81,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,81,Anomaly,0.98,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,81,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,81,Anomaly,0.6390361746835659,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,81,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,81,Anomaly,0.6098628640174866,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,82,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,82,Anomaly,0.87,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,82,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,82,Anomaly,0.5676203239354384,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,82,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,82,Anomaly,0.7854299545288086,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,83,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,83,Anomaly,0.9,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,83,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,83,Anomaly,0.6195111951069029,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,83,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,83,Anomaly,0.8689202070236206,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,84,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,84,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,84,Anomaly,0.6,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,84,Anomaly,0.6754786227392505,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,84,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,84,Anomaly,0.7530486583709717,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,85,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,85,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,85,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,85,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,85,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,85,Anomaly,0.6264890432357788,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,86,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,86,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,86,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,86,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,86,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,86,Anomaly,0.6605663299560547,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,87,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,87,Anomaly,0.8,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,87,Anomaly,0.8,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,87,Anomaly,0.50739540978312,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,87,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,87,Anomaly,0.7731162309646606,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,88,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,88,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,88,Anomaly,0.8,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,88,Anomaly,0.6430377908720418,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,88,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,88,Anomaly,0.7574939727783203,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,89,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,89,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,89,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,89,Anomaly,0.6136134810133418,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,89,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,89,Anomaly,0.6218854188919067,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,90,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,90,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,90,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,90,Anomaly,0.7142807828042624,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,90,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,90,Anomaly,0.6764253377914429,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,91,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,91,Anomaly,0.93,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,91,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,91,Anomaly,0.5719737512047355,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,91,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,91,Anomaly,0.7598385810852051,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,92,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,92,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,92,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,92,Anomaly,0.6248688167545906,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,92,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,92,Anomaly,0.5702527165412903,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,93,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,93,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,93,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,93,Anomaly,0.7142807828042624,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,93,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,93,Anomaly,0.6947986483573914,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,94,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,94,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,94,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,94,Anomaly,0.6261631465858626,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,94,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,94,Anomaly,0.7731998562812805,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,95,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,95,Anomaly,0.93,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,95,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,95,Anomaly,0.6243486778670543,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,95,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,95,Anomaly,0.5940749645233154,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,96,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,96,Anomaly,0.97,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,96,Anomaly,0.8,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,96,Anomaly,0.6745885527014042,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,96,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,96,Anomaly,0.8032553195953369,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,97,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,97,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,97,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,97,Anomaly,0.7112483012816285,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,97,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,97,Anomaly,0.6470186114311218,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,98,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,98,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,98,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,98,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,98,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,98,Anomaly,0.5958510041236877,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,99,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,99,Anomaly,0.93,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,99,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,99,Anomaly,0.6243486778670543,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,99,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,99,Anomaly,0.5957292318344116,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,100,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,100,Anomaly,0.94,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,100,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,100,Anomaly,0.6385471347487354,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,100,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,100,Anomaly,0.6402450799942017,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,101,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,101,Anomaly,0.73,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,101,Anomaly,0.8,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,101,Anomaly,0.510514487607787,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,101,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,101,Anomaly,0.6522243022918701,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,102,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,102,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,102,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,102,Anomaly,0.7378541382622691,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,102,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,102,Anomaly,0.6295510530471802,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,103,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,103,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,103,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,103,Anomaly,0.6871250481012396,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,103,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,103,Anomaly,0.7141919136047363,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,104,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,104,Anomaly,0.81,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,104,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,104,Anomaly,0.6089714708386308,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,104,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,104,Anomaly,0.7718421816825867,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,105,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,105,Anomaly,0.98,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,105,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,105,Anomaly,0.6701260708700202,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,105,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,105,Anomaly,0.7514795064926147,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,106,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,106,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,106,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,106,Anomaly,0.7259668019767198,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,106,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,106,Anomaly,0.6955976486206055,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,107,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,107,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,107,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,107,Anomaly,0.6540759611224418,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,107,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,107,Anomaly,0.5909343361854553,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,108,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,108,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,108,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,108,Anomaly,0.6647217981745396,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,108,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,108,Anomaly,0.7733138799667358,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,109,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,109,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,109,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,109,Anomaly,0.6905863270886324,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,109,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,109,Anomaly,0.6067497730255127,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,110,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,110,Anomaly,0.56,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,110,Normal,0.8,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,110,Normal,0.5252500949922254,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,110,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,110,Anomaly,0.7865525484085083,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,111,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,111,Normal,0.81,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,111,Anomaly,0.6,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,111,Normal,0.6293501513810034,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,111,Anomaly,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,111,Anomaly,0.6052049994468689,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,112,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,112,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,112,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,112,Anomaly,0.7378541382622691,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,112,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,112,Anomaly,0.6083818078041077,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,113,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,113,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,113,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,113,Anomaly,0.7014918184807514,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,113,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,113,Anomaly,0.6045044660568237,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,114,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,114,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,114,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,114,Anomaly,0.6271488123696776,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,114,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,114,Anomaly,0.5952296257019043,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,115,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,115,Anomaly,0.97,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,115,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,115,Anomaly,0.617015164842847,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,115,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,115,Anomaly,0.6239175796508789,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,116,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,116,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,116,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,116,Anomaly,0.6839988877484587,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,116,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,116,Anomaly,0.5869373679161072,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,117,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,117,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,117,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,117,Anomaly,0.6770138729840506,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,117,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,117,Anomaly,0.7850885987281799,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,118,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,118,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,118,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,118,Anomaly,0.7378541382622691,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,118,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,118,Anomaly,0.6107580065727234,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,119,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,119,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,119,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,119,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,119,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,119,Anomaly,0.6212539672851562,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,120,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,120,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,120,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,120,Anomaly,0.6648186775414879,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,120,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,120,Anomaly,0.7390652298927307,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,121,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,121,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,121,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,121,Normal,0.6424696517335163,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,121,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,121,Anomaly,0.7215337157249451,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,122,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,122,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,122,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,122,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,122,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,122,Anomaly,0.6360354423522949,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,123,Anomaly,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,123,Anomaly,0.92,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,123,Anomaly,0.6,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,123,Anomaly,0.5208554238594941,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,123,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,123,Anomaly,0.6060090065002441,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,124,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,124,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,124,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,124,Anomaly,0.68260735611972,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,124,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,124,Anomaly,0.5891785621643066,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,125,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,125,Anomaly,0.97,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,125,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,125,Anomaly,0.5635813957874322,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,125,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,125,Anomaly,0.7865645885467529,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,126,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,126,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,126,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,126,Anomaly,0.7158836742656471,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,126,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,126,Anomaly,0.6065579056739807,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,127,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,127,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,127,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,127,Anomaly,0.7357688514140824,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,127,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,127,Anomaly,0.5964895486831665,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,128,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,128,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,128,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,128,Anomaly,0.6943475845935005,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,128,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,128,Anomaly,0.5752054452896118,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,129,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,129,Anomaly,0.89,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,129,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,129,Anomaly,0.6746847500062215,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,129,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,129,Anomaly,0.6236289143562317,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,130,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,130,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,130,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,130,Anomaly,0.7026971120219895,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,130,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,130,Anomaly,0.6081668138504028,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,131,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,131,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,131,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,131,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,131,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,131,Anomaly,0.6278375387191772,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,132,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,132,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,132,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,132,Anomaly,0.6747282506526783,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,132,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,132,Anomaly,0.584883451461792,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,133,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,133,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,133,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,133,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,133,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,133,Anomaly,0.723433792591095,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,134,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,134,Anomaly,0.98,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,134,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,134,Anomaly,0.672316970296245,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,134,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,134,Anomaly,0.7635846138000488,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,135,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,135,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,135,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,135,Anomaly,0.6874298175327694,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,135,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,135,Anomaly,0.5943238735198975,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,136,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,136,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,136,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,136,Anomaly,0.6540759611224418,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,136,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,136,Anomaly,0.6079568862915039,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,137,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,137,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,137,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,137,Anomaly,0.6161733184454617,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,137,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,137,Anomaly,0.7628915309906006,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,138,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,138,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,138,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,138,Anomaly,0.7492620914961062,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,138,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,138,Anomaly,0.6123409867286682,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,139,Anomaly,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,139,Anomaly,0.99,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,139,Anomaly,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,139,Anomaly,0.5626900213234823,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,139,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,139,Anomaly,0.6123006939888,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,140,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,140,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,140,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,140,Anomaly,0.6540759611224418,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,140,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,140,Anomaly,0.5798487067222595,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,141,Anomaly,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,141,Normal,0.6,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,141,Anomaly,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,141,Normal,0.5361520939884132,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,141,Anomaly,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,141,Anomaly,0.5809144973754883,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,142,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,142,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,142,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,142,Anomaly,0.7240504889187542,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,142,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,142,Anomaly,0.6091770529747009,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,143,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,143,Normal,0.62,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,143,Anomaly,0.6,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,143,Normal,0.5993809967739749,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,143,Anomaly,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,143,Anomaly,0.6152552366256714,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,144,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,144,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,144,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,144,Anomaly,0.7254600827767551,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,144,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,144,Anomaly,0.5966358780860901,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,145,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,145,Anomaly,0.97,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,145,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,145,Anomaly,0.6564553182352977,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,145,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,145,Anomaly,0.7720576524734497,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,146,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,146,Anomaly,0.96,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,146,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,146,Anomaly,0.6014100776253775,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,146,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,146,Anomaly,0.6085386276245117,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,147,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,147,Normal,0.63,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,147,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,147,Normal,0.5666960790335007,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,147,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,147,Anomaly,0.7908951640129089,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,148,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,148,Anomaly,0.88,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,148,Anomaly,0.8,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,148,Anomaly,0.6099452807705226,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,148,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,148,Anomaly,0.7474498152732849,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,149,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,149,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,149,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,149,Anomaly,0.7254600827767551,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,149,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,149,Anomaly,0.5947359800338745,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,150,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,150,Anomaly,0.97,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,150,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,150,Anomaly,0.5870269789476723,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,150,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,150,Anomaly,0.5678415298461914,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,151,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,151,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,151,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,151,Anomaly,0.7142807828042624,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,151,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,151,Anomaly,0.6570720672607422,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,152,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,152,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,152,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,152,Anomaly,0.7158836742656471,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,152,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,152,Anomaly,0.6694351434707642,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,153,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,153,Anomaly,0.98,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,153,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,153,Anomaly,0.6252846232926597,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,153,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,153,Anomaly,0.7812311053276062,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,154,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,154,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,154,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,154,Anomaly,0.6621336464617102,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,154,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,154,Anomaly,0.6403052806854248,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,155,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,155,Anomaly,0.74,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,155,Anomaly,0.6,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,155,Anomaly,0.5283678372480618,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,155,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,155,Anomaly,0.7497904300689697,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,156,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,156,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,156,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,156,Anomaly,0.5665181239902235,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,156,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,156,Anomaly,0.7359923720359802,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,157,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,157,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,157,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,157,Anomaly,0.6648186775414879,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,157,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,157,Anomaly,0.7208576202392578,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,158,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,158,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,158,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,158,Anomaly,0.7008327350708057,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,158,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,158,Anomaly,0.6094951033592224,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,159,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,159,Normal,0.98,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,159,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,159,Normal,0.6424696517335163,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,159,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,159,Anomaly,0.78526371717453,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,160,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,160,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,160,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,160,Anomaly,0.7075800520103427,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,160,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,160,Anomaly,0.591971755027771,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,161,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,161,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,161,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,161,Anomaly,0.7378541382622691,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,161,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,161,Anomaly,0.6252806186676025,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,162,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,162,Anomaly,0.97,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,162,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,162,Anomaly,0.6644121123785842,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,162,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,162,Anomaly,0.6406151056289673,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,163,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,163,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,163,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,163,Anomaly,0.7158836742656471,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,163,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,163,Anomaly,0.6463930606842041,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,164,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,164,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,164,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,164,Anomaly,0.6248688167545906,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,164,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,164,Anomaly,0.5707297325134277,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,165,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,165,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,165,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,165,Anomaly,0.6943475845935005,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,165,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,165,Anomaly,0.5760374069213867,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,166,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,166,Anomaly,0.94,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,166,Anomaly,0.8,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,166,Anomaly,0.5795621201513814,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,166,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,166,Anomaly,0.6202234029769897,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,167,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,167,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,167,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,167,Anomaly,0.7012234996491997,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,167,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,167,Anomaly,0.6896771788597107,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,168,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,168,Anomaly,0.98,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,168,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,168,Anomaly,0.6094327326583425,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,168,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,168,Anomaly,0.7467859387397766,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,169,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,169,Anomaly,0.97,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,169,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,169,Anomaly,0.700388164660423,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,169,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,169,Anomaly,0.5901709794998169,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,170,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,170,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,170,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,170,Anomaly,0.6981110065960449,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,170,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,170,Anomaly,0.6349482536315918,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,171,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,171,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,171,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,171,Anomaly,0.7026971120219895,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,171,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,171,Anomaly,0.6091783046722412,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,172,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+RF,172,Normal,0.98,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+K-NN,172,Normal,1.0,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+Ada Boost,172,Normal,0.6424696517335163,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+SVM,172,Normal,,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+LSTM,172,Anomaly,0.784977912902832,True,uncertain,human_review,Models disagree; abstain pending human review.,True
+DT,173,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,173,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,173,Anomaly,0.6,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,173,Anomaly,0.6754786227392505,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,173,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,173,Anomaly,0.752646803855896,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,174,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,174,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,174,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,174,Anomaly,0.6649869122031751,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,174,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,174,Anomaly,0.6062520146369934,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,175,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,175,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,175,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,175,Anomaly,0.7132291559459855,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,175,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,175,Anomaly,0.6310192346572876,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,176,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,176,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,176,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,176,Anomaly,0.6895714848989548,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,176,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,176,Anomaly,0.6134465932846069,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,177,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,177,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,177,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,177,Anomaly,0.7378541382622691,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,177,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,177,Anomaly,0.6132206916809082,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,178,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,178,Anomaly,0.96,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,178,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,178,Anomaly,0.6622497224253655,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,178,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,178,Anomaly,0.7375540733337402,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,179,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,179,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,179,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,179,Anomaly,0.7014918184807514,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,179,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,179,Anomaly,0.602531373500824,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,180,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,180,Anomaly,0.97,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,180,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,180,Anomaly,0.6359411719970637,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,180,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,180,Anomaly,0.6023291945457458,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,181,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,181,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,181,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,181,Anomaly,0.662678172435755,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,181,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,181,Anomaly,0.6144511699676514,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,182,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,182,Anomaly,0.98,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,182,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,182,Anomaly,0.6731922862063776,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,182,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,182,Anomaly,0.5928909778594971,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,183,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,183,Anomaly,0.75,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,183,Anomaly,0.8,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,183,Anomaly,0.642638145660728,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,183,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,183,Anomaly,0.6474020481109619,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,184,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,184,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,184,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,184,Anomaly,0.6540759611224418,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,184,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,184,Anomaly,0.5928460955619812,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,185,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,185,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,185,Anomaly,0.6,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+Ada Boost,185,Anomaly,0.6626129634930111,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,185,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,185,Anomaly,0.5899348258972168,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,186,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,186,Anomaly,0.93,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,186,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,186,Anomaly,0.5783293590645998,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,186,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,186,Anomaly,0.7943691611289978,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,187,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,187,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,187,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,187,Anomaly,0.6658701024920569,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,187,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,187,Anomaly,0.6059008836746216,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,188,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,188,Anomaly,0.94,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,188,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,188,Anomaly,0.6746847500062215,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,188,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,188,Anomaly,0.664682149887085,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,189,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,189,Anomaly,0.86,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+K-NN,189,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,189,Anomaly,0.6204957673976319,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,189,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,189,Anomaly,0.7596547603607178,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,190,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,190,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,190,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,190,Anomaly,0.6646083302747392,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,190,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,190,Anomaly,0.5971266031265259,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,191,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,191,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,191,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,191,Anomaly,0.7132291559459855,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,191,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,191,Anomaly,0.6212817430496216,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,192,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,192,Anomaly,0.91,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,192,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,192,Anomaly,0.6540759611224418,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,192,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,192,Anomaly,0.5873762965202332,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,193,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,193,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,193,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,193,Anomaly,0.7012922811240749,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,193,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,193,Anomaly,0.7535862326622009,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,194,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,194,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,194,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,194,Anomaly,0.6540759611224418,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,194,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,194,Anomaly,0.5779560208320618,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,195,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,195,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,195,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,195,Anomaly,0.6567302218334596,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,195,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,195,Anomaly,0.5847898721694946,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+DT,196,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,196,Anomaly,0.98,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,196,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,196,Anomaly,0.6252846232926597,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,196,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,196,Anomaly,0.7830935120582581,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,197,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,197,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,197,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,197,Anomaly,0.5960645203541777,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+SVM,197,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,197,Anomaly,0.7741444110870361,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,198,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,198,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,198,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,198,Anomaly,0.7378541382622691,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,198,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,198,Anomaly,0.6130930185317993,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+DT,199,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+RF,199,Anomaly,0.99,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+K-NN,199,Anomaly,1.0,False,high,alert_and_recommend_containment,High-confidence attack prediction; alert and recommend containment.,False
+Ada Boost,199,Anomaly,0.689340695486143,False,medium,enhanced_monitoring_and_verify,Attack prediction needs verification before any response.,False
+SVM,199,Anomaly,,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True
+LSTM,199,Anomaly,0.5943899750709534,False,uncertain,human_review,Confidence is missing or below the review threshold; abstain.,True

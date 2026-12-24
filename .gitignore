@@ -1,2 +1,5 @@
 ﻿data/IoT_Network_Intrusion_Dataset.csv
 venv/
+.venv312/
+data/IoT_Network_Intrusion_LSTM_sequences*.npz
+outputs_lstm/

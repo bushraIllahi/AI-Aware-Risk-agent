@@ -1,0 +1,14 @@
+{
+  "n_splits": 10,
+  "random_state": 42,
+  "epochs": 10,
+  "batch_size": 256,
+  "identifier_columns_removed": [
+    "Flow_ID",
+    "Src_IP",
+    "Dst_IP",
+    "Src_Port",
+    "Dst_Port"
+  ],
+  "leakage_control": "variance threshold, scaling, and SMOTE fitted inside each training fold"
+}

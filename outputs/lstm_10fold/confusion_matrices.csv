@@ -1,0 +1,76 @@
+Task,Setting,Actual,Predicted,Count
+category,none,DoS,DoS,18886
+category,none,DoS,MITM ARP Spoofing,0
+category,none,DoS,Mirai,79
+category,none,DoS,Normal,37
+category,none,DoS,Scan,1
+category,none,MITM ARP Spoofing,DoS,1
+category,none,MITM ARP Spoofing,MITM ARP Spoofing,15
+category,none,MITM ARP Spoofing,Mirai,4834
+category,none,MITM ARP Spoofing,Normal,26
+category,none,MITM ARP Spoofing,Scan,7
+category,none,Mirai,DoS,20
+category,none,Mirai,MITM ARP Spoofing,4
+category,none,Mirai,Mirai,60998
+category,none,Mirai,Normal,471
+category,none,Mirai,Scan,37
+category,none,Normal,DoS,52
+category,none,Normal,MITM ARP Spoofing,0
+category,none,Normal,Mirai,1840
+category,none,Normal,Normal,6958
+category,none,Normal,Scan,18
+category,none,Scan,DoS,1
+category,none,Scan,MITM ARP Spoofing,0
+category,none,Scan,Mirai,5186
+category,none,Scan,Normal,126
+category,none,Scan,Scan,403
+category,SMOTE,DoS,DoS,18911
+category,SMOTE,DoS,MITM ARP Spoofing,21
+category,SMOTE,DoS,Mirai,28
+category,SMOTE,DoS,Normal,35
+category,SMOTE,DoS,Scan,8
+category,SMOTE,MITM ARP Spoofing,DoS,0
+category,SMOTE,MITM ARP Spoofing,MITM ARP Spoofing,3206
+category,SMOTE,MITM ARP Spoofing,Mirai,90
+category,SMOTE,MITM ARP Spoofing,Normal,30
+category,SMOTE,MITM ARP Spoofing,Scan,1557
+category,SMOTE,Mirai,DoS,2
+category,SMOTE,Mirai,MITM ARP Spoofing,9876
+category,SMOTE,Mirai,Mirai,42132
+category,SMOTE,Mirai,Normal,2929
+category,SMOTE,Mirai,Scan,6591
+category,SMOTE,Normal,DoS,37
+category,SMOTE,Normal,MITM ARP Spoofing,223
+category,SMOTE,Normal,Mirai,110
+category,SMOTE,Normal,Normal,7934
+category,SMOTE,Normal,Scan,564
+category,SMOTE,Scan,DoS,0
+category,SMOTE,Scan,MITM ARP Spoofing,1289
+category,SMOTE,Scan,Mirai,150
+category,SMOTE,Scan,Normal,219
+category,SMOTE,Scan,Scan,4058
+category,class_weights,DoS,DoS,18871
+category,class_weights,DoS,MITM ARP Spoofing,25
+category,class_weights,DoS,Mirai,40
+category,class_weights,DoS,Normal,59
+category,class_weights,DoS,Scan,8
+category,class_weights,MITM ARP Spoofing,DoS,0
+category,class_weights,MITM ARP Spoofing,MITM ARP Spoofing,3150
+category,class_weights,MITM ARP Spoofing,Mirai,90
+category,class_weights,MITM ARP Spoofing,Normal,35
+category,class_weights,MITM ARP Spoofing,Scan,1608
+category,class_weights,Mirai,DoS,20
+category,class_weights,Mirai,MITM ARP Spoofing,10954
+category,class_weights,Mirai,Mirai,41887
+category,class_weights,Mirai,Normal,2302
+category,class_weights,Mirai,Scan,6367
+category,class_weights,Normal,DoS,50
+category,class_weights,Normal,MITM ARP Spoofing,395
+category,class_weights,Normal,Mirai,112
+category,class_weights,Normal,Normal,7560
+category,class_weights,Normal,Scan,751
+category,class_weights,Scan,DoS,0
+category,class_weights,Scan,MITM ARP Spoofing,1617
+category,class_weights,Scan,Mirai,147
+category,class_weights,Scan,Normal,347
+category,class_weights,Scan,Scan,3605

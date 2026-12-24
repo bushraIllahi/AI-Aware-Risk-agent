@@ -9,3 +9,5 @@ Ada Boost,Anomaly,0.992,0.999,0.996
 Ada Boost,Normal,0.99,0.921,0.954
 SVM,Anomaly,0.976,0.981,0.979
 SVM,Normal,0.797,0.756,0.776
+LSTM,Anomaly,0.966,0.981,0.973
+LSTM,Normal,0.764,0.644,0.699
